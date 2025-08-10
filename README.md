@@ -9,7 +9,7 @@ The results are visualized in an **interactive Power BI dashboard** to help mark
 
 
 ## 📊 Dashboard Preview
-![Bank Customer Segmentation Dashboard](BankCustomerSegmentationDashboard.png)
+![Bank Customer Segmentation Dashboard](Bank%20Customer%20Segmentation%20Dashboard.png)
 
 > *The dashboard allows filtering by segment, job, education, and contact type while displaying KPIs, conversion trends, and campaign performance.*
 
